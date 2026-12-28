@@ -15,7 +15,7 @@
     "destroy": "cdk destroy"
   },
   "dependencies": {
-    "aws-cdk-lib": "^2.261.0",
+    "aws-cdk-lib": "^2.279.0",
     "constructs": "^10.6.0"
   },
   "devDependencies": {
